@@ -1,0 +1,207 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\joao\\tcc\\MauiApp1\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{1640A648-4E69-4360-A34A-F7FACF161195}|MauiApp1\\MauiApp1.csproj|c:\\joao\\tcc\\mauiapp1\\mauiapp1\\appshell.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{1640A648-4E69-4360-A34A-F7FACF161195}|MauiApp1\\MauiApp1.csproj|solutionrelative:mauiapp1\\appshell.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1640A648-4E69-4360-A34A-F7FACF161195}|MauiApp1\\MauiApp1.csproj|c:\\joao\\tcc\\mauiapp1\\mauiapp1\\appshell.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1640A648-4E69-4360-A34A-F7FACF161195}|MauiApp1\\MauiApp1.csproj|solutionrelative:mauiapp1\\appshell.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1640A648-4E69-4360-A34A-F7FACF161195}|MauiApp1\\MauiApp1.csproj|c:\\joao\\tcc\\mauiapp1\\mauiapp1\\views\\homepage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{1640A648-4E69-4360-A34A-F7FACF161195}|MauiApp1\\MauiApp1.csproj|solutionrelative:mauiapp1\\views\\homepage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1640A648-4E69-4360-A34A-F7FACF161195}|MauiApp1\\MauiApp1.csproj|c:\\joao\\tcc\\mauiapp1\\mauiapp1\\viewmodels\\homeviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1640A648-4E69-4360-A34A-F7FACF161195}|MauiApp1\\MauiApp1.csproj|solutionrelative:mauiapp1\\viewmodels\\homeviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1640A648-4E69-4360-A34A-F7FACF161195}|MauiApp1\\MauiApp1.csproj|c:\\joao\\tcc\\mauiapp1\\mauiapp1\\mauiprogram.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1640A648-4E69-4360-A34A-F7FACF161195}|MauiApp1\\MauiApp1.csproj|solutionrelative:mauiapp1\\mauiprogram.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1640A648-4E69-4360-A34A-F7FACF161195}|MauiApp1\\MauiApp1.csproj|c:\\joao\\tcc\\mauiapp1\\mauiapp1\\views\\concluidaspage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1640A648-4E69-4360-A34A-F7FACF161195}|MauiApp1\\MauiApp1.csproj|solutionrelative:mauiapp1\\views\\concluidaspage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1640A648-4E69-4360-A34A-F7FACF161195}|MauiApp1\\MauiApp1.csproj|c:\\joao\\tcc\\mauiapp1\\mauiapp1\\views\\concluidaspage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{1640A648-4E69-4360-A34A-F7FACF161195}|MauiApp1\\MauiApp1.csproj|solutionrelative:mauiapp1\\views\\concluidaspage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1640A648-4E69-4360-A34A-F7FACF161195}|MauiApp1\\MauiApp1.csproj|c:\\joao\\tcc\\mauiapp1\\mauiapp1\\views\\pendentespage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1640A648-4E69-4360-A34A-F7FACF161195}|MauiApp1\\MauiApp1.csproj|solutionrelative:mauiapp1\\views\\pendentespage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1640A648-4E69-4360-A34A-F7FACF161195}|MauiApp1\\MauiApp1.csproj|c:\\joao\\tcc\\mauiapp1\\mauiapp1\\views\\pendentespage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{1640A648-4E69-4360-A34A-F7FACF161195}|MauiApp1\\MauiApp1.csproj|solutionrelative:mauiapp1\\views\\pendentespage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1640A648-4E69-4360-A34A-F7FACF161195}|MauiApp1\\MauiApp1.csproj|c:\\joao\\tcc\\mauiapp1\\mauiapp1\\views\\homepage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1640A648-4E69-4360-A34A-F7FACF161195}|MauiApp1\\MauiApp1.csproj|solutionrelative:mauiapp1\\views\\homepage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1640A648-4E69-4360-A34A-F7FACF161195}|MauiApp1\\MauiApp1.csproj|c:\\joao\\tcc\\mauiapp1\\mauiapp1\\viewmodels\\tarefasviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1640A648-4E69-4360-A34A-F7FACF161195}|MauiApp1\\MauiApp1.csproj|solutionrelative:mauiapp1\\viewmodels\\tarefasviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "AppShell.xaml",
+              "DocumentMoniker": "C:\\joao\\tcc\\MauiApp1\\MauiApp1\\AppShell.xaml",
+              "RelativeDocumentMoniker": "MauiApp1\\AppShell.xaml",
+              "ToolTip": "C:\\joao\\tcc\\MauiApp1\\MauiApp1\\AppShell.xaml",
+              "RelativeToolTip": "MauiApp1\\AppShell.xaml",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAswCAAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-12-07T11:48:48.909Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "MauiProgram.cs",
+              "DocumentMoniker": "C:\\joao\\tcc\\MauiApp1\\MauiApp1\\MauiProgram.cs",
+              "RelativeDocumentMoniker": "MauiApp1\\MauiProgram.cs",
+              "ToolTip": "C:\\joao\\tcc\\MauiApp1\\MauiApp1\\MauiProgram.cs",
+              "RelativeToolTip": "MauiApp1\\MauiProgram.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-07T11:48:42.488Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "AppShell.xaml.cs",
+              "DocumentMoniker": "C:\\joao\\tcc\\MauiApp1\\MauiApp1\\AppShell.xaml.cs",
+              "RelativeDocumentMoniker": "MauiApp1\\AppShell.xaml.cs",
+              "ToolTip": "C:\\joao\\tcc\\MauiApp1\\MauiApp1\\AppShell.xaml.cs",
+              "RelativeToolTip": "MauiApp1\\AppShell.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-07T11:37:43.839Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "HomeViewModel.cs",
+              "DocumentMoniker": "C:\\joao\\tcc\\MauiApp1\\MauiApp1\\ViewModels\\HomeViewModel.cs",
+              "RelativeDocumentMoniker": "MauiApp1\\ViewModels\\HomeViewModel.cs",
+              "ToolTip": "C:\\joao\\tcc\\MauiApp1\\MauiApp1\\ViewModels\\HomeViewModel.cs",
+              "RelativeToolTip": "MauiApp1\\ViewModels\\HomeViewModel.cs",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAAABIAAAB1AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-07T11:39:31.321Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "HomePage.xaml",
+              "DocumentMoniker": "C:\\joao\\tcc\\MauiApp1\\MauiApp1\\Views\\HomePage.xaml",
+              "RelativeDocumentMoniker": "MauiApp1\\Views\\HomePage.xaml",
+              "ToolTip": "C:\\joao\\tcc\\MauiApp1\\MauiApp1\\Views\\HomePage.xaml",
+              "RelativeToolTip": "MauiApp1\\Views\\HomePage.xaml",
+              "ViewState": "AgIAABgAAAAAAAAAAAAswC0AAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-12-07T11:43:04.967Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "ConcluidasPage.xaml.cs",
+              "DocumentMoniker": "C:\\joao\\tcc\\MauiApp1\\MauiApp1\\Views\\ConcluidasPage.xaml.cs",
+              "RelativeDocumentMoniker": "MauiApp1\\Views\\ConcluidasPage.xaml.cs",
+              "ToolTip": "C:\\joao\\tcc\\MauiApp1\\MauiApp1\\Views\\ConcluidasPage.xaml.cs",
+              "RelativeToolTip": "MauiApp1\\Views\\ConcluidasPage.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAzAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-07T11:46:45.946Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "ConcluidasPage.xaml",
+              "DocumentMoniker": "C:\\joao\\tcc\\MauiApp1\\MauiApp1\\Views\\ConcluidasPage.xaml",
+              "RelativeDocumentMoniker": "MauiApp1\\Views\\ConcluidasPage.xaml",
+              "ToolTip": "C:\\joao\\tcc\\MauiApp1\\MauiApp1\\Views\\ConcluidasPage.xaml",
+              "RelativeToolTip": "MauiApp1\\Views\\ConcluidasPage.xaml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-12-07T11:46:21.725Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "PendentesPage.xaml.cs",
+              "DocumentMoniker": "C:\\joao\\tcc\\MauiApp1\\MauiApp1\\Views\\PendentesPage.xaml.cs",
+              "RelativeDocumentMoniker": "MauiApp1\\Views\\PendentesPage.xaml.cs",
+              "ToolTip": "C:\\joao\\tcc\\MauiApp1\\MauiApp1\\Views\\PendentesPage.xaml.cs",
+              "RelativeToolTip": "MauiApp1\\Views\\PendentesPage.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-07T11:45:37.953Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "PendentesPage.xaml",
+              "DocumentMoniker": "C:\\joao\\tcc\\MauiApp1\\MauiApp1\\Views\\PendentesPage.xaml",
+              "RelativeDocumentMoniker": "MauiApp1\\Views\\PendentesPage.xaml",
+              "ToolTip": "C:\\joao\\tcc\\MauiApp1\\MauiApp1\\Views\\PendentesPage.xaml",
+              "RelativeToolTip": "MauiApp1\\Views\\PendentesPage.xaml",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAswBoAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-12-07T11:45:09.793Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "HomePage.xaml.cs",
+              "DocumentMoniker": "C:\\joao\\tcc\\MauiApp1\\MauiApp1\\Views\\HomePage.xaml.cs",
+              "RelativeDocumentMoniker": "MauiApp1\\Views\\HomePage.xaml.cs",
+              "ToolTip": "C:\\joao\\tcc\\MauiApp1\\MauiApp1\\Views\\HomePage.xaml.cs",
+              "RelativeToolTip": "MauiApp1\\Views\\HomePage.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-07T11:44:25.191Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "TarefasViewModel.cs",
+              "DocumentMoniker": "C:\\joao\\tcc\\MauiApp1\\MauiApp1\\ViewModels\\TarefasViewModel.cs",
+              "RelativeDocumentMoniker": "MauiApp1\\ViewModels\\TarefasViewModel.cs",
+              "ToolTip": "C:\\joao\\tcc\\MauiApp1\\MauiApp1\\ViewModels\\TarefasViewModel.cs",
+              "RelativeToolTip": "MauiApp1\\ViewModels\\TarefasViewModel.cs",
+              "ViewState": "AgIAACQAAAAAAAAAAAAmwDgAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-07T11:41:08.641Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

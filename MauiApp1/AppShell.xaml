@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<Shell
+    x:Class="MauiApp1.AppShell"
+    xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+    xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+    xmlns:views="clr-namespace:MauiApp1.Views"
+    Shell.FlyoutBehavior="Flyout">
+
+    <FlyoutItem Title="Início">
+        <FlyoutItem.Icon>
+            <FontImageSource Glyph="🏠" Size="20" />
+        </FlyoutItem.Icon>
+
+        <ShellContent Title="Home" ContentTemplate="{DataTemplate views:HomePage}">
+            <ShellContent.Icon>
+                <FontImageSource Glyph="🏠" Size="20" />
+            </ShellContent.Icon>
+        </ShellContent>
+
+        <ShellContent Title="Pendentes" ContentTemplate="{DataTemplate views:PendentesPage}">
+            <ShellContent.Icon>
+                <FontImageSource Glyph="📋" Size="20" />
+            </ShellContent.Icon>
+        </ShellContent>
+
+        <ShellContent Title="Concluídas" ContentTemplate="{DataTemplate views:ConcluidasPage}">
+            <ShellContent.Icon>
+                <FontImageSource Glyph="✅" Size="20" />
+            </ShellContent.Icon>
+        </ShellContent>
+    </FlyoutItem>
+
+</Shell>

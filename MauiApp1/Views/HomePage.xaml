@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="MauiApp1.Views.HomePage"
+             Title="HomePage">
+    <ContentPage.Resources>
+        <Color x:Key="CorPrimaria">#4F46E5</Color>
+        <Color x:Key="CorCard">#FFFFFF</Color>
+
+        <Style x:Key="EstiloCard" TargetType="Border">
+            <Setter Property="BackgroundColor" Value="{StaticResource CorCard}" />
+            <Setter Property="Stroke" Value="#E5E7EB" />
+            <Setter Property="StrokeShape" Value="RoundRectangle 12" />
+            <Setter Property="Padding" Value="16" />
+        </Style>
+    </ContentPage.Resources>
+
+    <VerticalStackLayout Padding="16" Spacing="14">
+
+        <Border BackgroundColor="{StaticResource CorPrimaria}" StrokeShape="RoundRectangle 12" Padding="18">
+            <VerticalStackLayout Spacing="4">
+                <Label Text="StudyFlow" FontSize="22" FontAttributes="Bold" TextColor="White" />
+                <Label Text="Organizador simples de tarefas" FontSize="14" TextColor="#E0E7FF" />
+            </VerticalStackLayout>
+        </Border>
+
+        
+        <Border Style="{StaticResource EstiloCard}">
+            <Border.GestureRecognizers>
+                <TapGestureRecognizer Command="{Binding IrParaPendentesCommand}" />
+            </Border.GestureRecognizers>
+            <VerticalStackLayout Spacing="4">
+                <Label Text="📋 Tarefas Pendentes" FontSize="17" FontAttributes="Bold" />
+                <Label Text="Toque para abrir a aba de tarefas" FontSize="13" TextColor="Gray" />
+            </VerticalStackLayout>
+        </Border>
+
+        <Border Style="{StaticResource EstiloCard}">
+            <Border.GestureRecognizers>
+                <TapGestureRecognizer Command="{Binding IrParaConcluidasCommand}" />
+            </Border.GestureRecognizers>
+            <VerticalStackLayout Spacing="4">
+                <Label Text="✅ Tarefas Concluídas" FontSize="17" FontAttributes="Bold" />
+                <Label Text="Toque para abrir a aba de concluídas" FontSize="13" TextColor="Gray" />
+            </VerticalStackLayout>
+        </Border>
+
+    </VerticalStackLayout>
+</ContentPage>
